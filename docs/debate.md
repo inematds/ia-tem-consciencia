@@ -21,3 +21,5 @@ Registre o modelo e a versão, a observação, a origem e a data. Identifique o 
 - **Codificação esparsa e suave.** Poucos elementos da representação ficam ativos por vez, e estímulos parecidos têm representações próximas.
 - **Codificação preditiva.** Uma hipótese sobre a entrada gera uma previsão, e o sistema usa a diferença entre previsão e entrada para atualizar seu processamento.
 - **Agência e incorporação.** Agência trata de agir de acordo com metas. Incorporação trata de modelar como as próprias ações alteram o que o sistema percebe.
+- **Espaço de trabalho de capacidade limitada.** Parte do sistema que recebe apenas uma seleção das informações que os módulos produzem.
+- **Estado de atenção.** Informação sobre o que recebe prioridade no processamento naquele momento.

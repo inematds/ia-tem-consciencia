@@ -20,7 +20,7 @@ This kit helps you evaluate a claim that AI is conscious. It includes the follow
 
 - A local checker with questions based on 14 properties proposed in the literature and a next step for checking each type of evidence.
 - Three fictional examples for comparing a self-report, a behavioral test, and a study of internal mechanisms.
-- A [timeline and glossary](docs/debate.md) to help you find the research and understand the terms.
+- A [timeline and glossary](docs/debate.en.md) to help you find the research and understand the terms.
 - A [playbook](PLAYBOOK.en.md) for building a working example and tests for repeating the verification.
 
 ## Three views
@@ -38,7 +38,7 @@ On a computer with Git and Python 3.9 or later, run these commands.
     python3 -B -m unittest -v
     python3 -B conferir.py --arquivo exemplos/relato.txt
 
-The program reads a UTF-8 file or accepts input from standard input with `--stdin`. The default is `--tipo relato`. Choose `comportamento` for behavioral test results or `mecanismo` for a study of internal operations. If your material combines all three, run the checker separately for each type of evidence. The [worksheet glossary](docs/debate.md#termos-da-ficha) explains terms such as recurrent processing and predictive coding. The tool checks that the excerpt contains text and uses the category you selected. The CLI responds in Portuguese and provides a worksheet for you to work through.
+The program reads a UTF-8 file or accepts input from standard input with `--stdin`. The default is `--tipo relato`. Choose `comportamento` for behavioral test results or `mecanismo` for a study of internal operations. If your material combines all three, run the checker separately for each type of evidence. The [worksheet glossary](docs/debate.en.md) explains terms such as recurrent processing and predictive coding. The tool checks that the excerpt contains text and uses the category you selected. The CLI responds in Portuguese and provides a worksheet for you to work through.
 
 The script uses the standard library, keeps the excerpt in memory, and prints the guidance. Empty input, an invalid file, or an unknown option produces exit code 2. On Windows, use `py -3` in place of `python3`. You can try the method using just the examples in the guide.
 
@@ -47,7 +47,7 @@ The script uses the standard library, keeps the excerpt in memory, and prints th
 1. 🧠 Choose the claim and save its context. To practice, open [the fictional example](exemplos/relato.txt).
 2. ⚙️ The program displays the worksheet. Run `python3 -B conferir.py --arquivo exemplos/relato.txt` and look for “O que pode sustentar” and “Próxima checagem”.
 3. 🧠 Compare another category. Run `python3 -B conferir.py --tipo mecanismo --arquivo exemplos/mecanismo.txt` and see what data you would need to request from the author of the purported study.
-4. 🧠 Consult [the timeline](docs/debate.md) and record the material that could support each relevant indicator.
+4. 🧠 Consult [the timeline](docs/debate.en.md) and record the material that could support each relevant indicator.
 5. ⚙️ To verify the installation, run `python3 -B -m unittest -v`. The suite checks the list of indicators, the guidance for all three categories, the omission of the original text from the output, and the rejection of empty input.
 
 ## Scientific basis

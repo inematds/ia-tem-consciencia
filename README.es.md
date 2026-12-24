@@ -20,7 +20,7 @@ Con este kit puedes evaluar una afirmación de que la IA tiene conciencia. Inclu
 
 - Un verificador local con preguntas basadas en 14 propiedades propuestas en la literatura y un paso de verificación para cada tipo de evidencia.
 - Tres ejemplos ficticios para comparar un autorreporte, una prueba de comportamiento y un estudio del mecanismo.
-- Una [cronología y un glosario](docs/debate.md) para ubicar las investigaciones y entender los términos.
+- Una [cronología y un glosario](docs/debate.es.md) para ubicar las investigaciones y entender los términos.
 - Un [playbook](PLAYBOOK.es.md) para armar un ejemplo funcional y pruebas para repetir la verificación.
 
 ## Tres perspectivas
@@ -38,7 +38,7 @@ En una computadora con Git y Python 3.9 o posterior:
     python3 -B -m unittest -v
     python3 -B conferir.py --arquivo exemplos/relato.txt
 
-El programa lee un archivo UTF-8 o recibe texto por la entrada estándar con --stdin. La opción predeterminada es --tipo relato. Elige comportamento para los resultados de una prueba o mecanismo para un estudio de las operaciones internas. Si el material combina los tres tipos, ejecuta el verificador por separado para cada evidencia. El [glosario de la ficha](docs/debate.md#termos-da-ficha) explica términos como procesamiento recurrente y codificación predictiva. La herramienta comprueba que el fragmento contiene texto y usa la categoría que elegiste. El resultado sirve como guía para que una persona revise el material.
+El programa lee un archivo UTF-8 o recibe texto por la entrada estándar con --stdin. La opción predeterminada es --tipo relato. Elige comportamento para los resultados de una prueba o mecanismo para un estudio de las operaciones internas. Si el material combina los tres tipos, ejecuta el verificador por separado para cada evidencia. El [glosario de la ficha](docs/debate.es.md) explica términos como procesamiento recurrente y codificación predictiva. La herramienta comprueba que el fragmento contiene texto y usa la categoría que elegiste. El resultado sirve como guía para que una persona revise el material.
 
 El script usa la biblioteca estándar, mantiene el fragmento en memoria e imprime las indicaciones. La interfaz de línea de comandos (CLI) responde en portugués. Si la entrada está vacía, el archivo es inválido o la opción es desconocida, el programa devuelve el código de salida 2. En Windows, usa py -3 en lugar de python3. Puedes probar el método solo con los ejemplos de la guía.
 
@@ -47,7 +47,7 @@ El script usa la biblioteca estándar, mantiene el fragmento en memoria e imprim
 1. 🧠 Elige la afirmación y guarda su contexto. Para practicar, abre [el ejemplo ficticio](exemplos/relato.txt).
 2. ⚙️ El programa muestra la ficha. Ejecuta python3 -B conferir.py --arquivo exemplos/relato.txt y busca “O que pode sustentar” y “Próxima checagem”.
 3. 🧠 Compara con otra categoría. Ejecuta python3 -B conferir.py --tipo mecanismo --arquivo exemplos/mecanismo.txt y fíjate qué datos tendrías que pedirle al autor del supuesto estudio.
-4. 🧠 Consulta [la cronología](docs/debate.md) y anota, junto a cada indicador pertinente, el material que podría respaldarlo.
+4. 🧠 Consulta [la cronología](docs/debate.es.md) y anota, junto a cada indicador pertinente, el material que podría respaldarlo.
 5. ⚙️ Para verificar la instalación, ejecuta python3 -B -m unittest -v. Las pruebas comprueban la lista de indicadores, las indicaciones para las tres categorías, que la salida omita el texto original y que el programa rechace una entrada vacía.
 
 ## Base científica
