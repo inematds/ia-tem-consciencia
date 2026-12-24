@@ -1,0 +1,2 @@
+Exemplo fictício.
+Os pesquisadores relatam que os módulos de som e imagem usam uma área de comunicação de capacidade limitada. Ao interromper o acesso a ela, o sistema perde desempenho em tarefas que combinam som e imagem.
