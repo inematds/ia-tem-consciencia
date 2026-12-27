@@ -14,6 +14,13 @@ You see a chatbot say it misses someone and want to know what that shows. This f
 
 > Read the repository, explain how to distinguish statements, behavior, and mechanisms, and run the fictional examples with my permission. Show what conclusion the evidence supports and what I would still need to verify.
 
+## How much it costs
+
+The guide and the kit are free, and the checker runs on your computer with no usage charges. AI is optional: if you paste the ready-made prompt into yours, it counts toward your plan's usage limit. If you're going to subscribe to one, check the price on the official website.
+
+- **🧠 AI:** Optional. It reads the kit, shows you how to run the example, and helps you separate what the AI says, how it behaves, and how it works. This counts toward your plan's usage limit.
+- **⚙️ Software, no AI:** The Python checker reads the excerpt and shows 14 questions and the next check. The tests also run on your computer, without using any AI.
+
 ## What's in the kit
 
 This kit helps you evaluate a claim that AI is conscious. It includes the following:

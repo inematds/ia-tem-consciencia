@@ -14,6 +14,13 @@ Ves que un chat dice que te extraña y quieres saber qué demuestra eso. Este ki
 
 > Lee el repositorio, explica cómo distinguir entre lo que la IA dice, su comportamiento y su mecanismo, y ejecuta los ejemplos ficticios con mi autorización. Muéstrame qué conclusión permite sacar la evidencia y qué tendría que verificar todavía.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y el verificador se ejecuta en tu computadora sin cobro por uso. La IA es opcional: si pegas el pedido listo en la tuya, el uso cuenta para el límite del plan que ya tienes. Si vas a suscribirte a uno, consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Opcional. Lee el kit, muestra cómo ejecutar el ejemplo y ayuda a separar lo que dice la IA, cómo se comporta y cómo funciona. El uso cuenta para el límite de tu plan.
+- **⚙️ Programa, sin IA:** El verificador en Python lee el fragmento y muestra 14 preguntas y la siguiente comprobación. Las pruebas también se ejecutan en la computadora, sin gastar IA.
+
 ## Qué incluye el kit
 
 Con este kit puedes evaluar una afirmación de que la IA tiene conciencia. Incluye lo siguiente.

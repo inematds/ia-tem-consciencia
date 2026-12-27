@@ -14,6 +14,13 @@ Você vê um chat dizer que sente saudade e quer saber o que isso demonstra. Est
 
 > Leia o repositório, explique como distinguir fala, comportamento e mecanismo e rode os exemplos fictícios com a minha autorização. Mostre que conclusão a evidência permite e o que eu ainda precisaria verificar.
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e o conferidor roda no seu computador sem cobrança por uso. A IA é opcional: se você colar o pedido pronto na sua, o uso conta no limite do plano que você já tem. Se for assinar um, confira o preço no site oficial.
+
+- **🧠 IA:** Opcional. Lê o kit, mostra como rodar o exemplo e ajuda a separar fala, comportamento e mecanismo. O uso conta no limite do seu plano.
+- **⚙️ Programa, sem IA:** O conferidor em Python lê o trecho e mostra 14 perguntas e a próxima checagem. Os testes também rodam no computador, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para você avaliar uma alegação de que a IA tem consciência. Para isso, você recebe:
